@@ -21,5 +21,14 @@ class ProductCategoryController extends Controller
         $obj->status_code = 1;
         $obj->save();
 
-    } 
+    }
+
+    public function update(Request $request){
+        $obj = ProductCategory::find($request->hiddenId);
+        $obj->category_name = $request->category_name;
+        $boj->sort_order = $request->sort_order ?? 0;
+        $obj->user_id = 1;
+        $obj->status_code = 1;
+        $obj->save();
+    }
 }
