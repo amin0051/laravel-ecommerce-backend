@@ -31,4 +31,10 @@ class ProductCategoryController extends Controller
         $obj->status_code = 1;
         $obj->save();
     }
+
+    public function destroy(Request $request){
+        $obj = ProductCategory::find($reequest->hiddenId);
+        $obj->status_code = 99;
+        $obj->save();
+    }
 }
