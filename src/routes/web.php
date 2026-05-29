@@ -25,3 +25,16 @@ Route::post('productcategory', [ProductCategoryController::class, 'store'])->nam
 Route::post('productcategoryUpdate', [ProductCategoryController::class, 'update'])->name('productcategory.update');
 Route::post('productcategoryDestroy', [ProductCategoryController::class, 'destroy'])->name('productcategory.destroy');
 
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -98,7 +98,7 @@
       <table class="table table-bordered" id="configTable">
         <thead>
          <tr>
-            <th>Name</th>
+            <th>Category Name</th>
             <th>Sort order</th>
          </tr>
         </thead>
@@ -110,9 +110,9 @@
                     foreach($results as $key => $value){
                     $html .= "<tr class='tableRow' 
                                 data-id='$value->id'
-                                data-name='$value->name'
+                                data-category_name='$value->category_name'
                                 data-sort='$value->sort_order'>";
-                    $html .= "<td>$value->name</td>";
+                    $html .= "<td>$value->category_name</td>";
                     $html .= "<td>$value->sort_order</td>";
                     $html .= "</tr>";
                 }
@@ -158,7 +158,7 @@
      <div class="right-drawer" id="drawer">
         <!-- aita sob jaigai din start -->
         <div class="d-flex justify-content-between align-items-center mb-3">
-         <h5 id="formTitle" class="mb-0">Add new floor</h5>
+         <h5 id="formTitle" class="mb-0">Add new ProductCategory</h5>
           <span id="drawerClose" style="cursor:pointer; font-size:20px;">✖</span>
         </div>
          <!-- aita sob jaigai din end -->
@@ -167,8 +167,8 @@
             <input type="hidden" id="hiddenId" value="" name="hiddenId">
             <div class="mb-3">
                 <div class="outlined-group">  
-                    <input type="text" name="category_name" class="form-control outlined-input name" id="name" placeholder="">
-                    <label for="name" class="outlined-label">Category Name*</label>
+                    <input type="text" name="category_name" class="form-control outlined-input category_name" id="category_name" placeholder="">
+                    <label for="category_name" class="outlined-label">Category Name*</label>
                 </div>
             </div>
 
@@ -239,15 +239,15 @@ $(document).ready(function(){
 
         resetForm();
 
-        $("#formTitle").text("Floor changes");
+        $("#formTitle").text("ProductCategory changes");
         selectedId = $(this).data('id');
 
-        let name = $(this).data('name');
+        let category_name = $(this).data('category_name');
         let sort = $(this).data('sort');
         $("#hiddenId").val(selectedId);
 
         // Fill form
-        $('.name').val(name);
+        $('.category_name').val(category_name);
         $('.sort_order').val(sort);
 
         // Show update section
@@ -301,7 +301,7 @@ function cancelDelete(){
 function resetForm(){
     selectedId = null;
 
-    $('.name').val('');
+    $('.category_name').val('');
     $('.sort_order').val('');
 
     resetError();  // 🔥 Important
@@ -337,9 +337,9 @@ window.myDestroyRoute = "{{ route('productcategory.destroy') }}";
 window.myErrorHandlerFields = [
         {
             type: "text",
-            name: "name",
-            selector: ".name",
-            label: "Name"
+            name: "category_name",
+            selector: ".category_name",
+            label: "Category Name"
         },
         {
             type: "text",
