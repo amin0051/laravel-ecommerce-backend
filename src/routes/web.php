@@ -5,6 +5,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProductCategoryController;
+use App\Http\Controllers\ProductController;
 
 
 
@@ -19,11 +20,20 @@ Route::get('/dashboard', function () {
     return view('dashboard'); // resources/views/dashboard.blade.php
 })->name('dashboard');
 
-
+//productcategories 
 Route::get('productcategory', [ProductCategoryController::class, 'index'])->name('productcategory.index');
 Route::post('productcategory', [ProductCategoryController::class, 'store'])->name('productcategory.store');
 Route::post('productcategoryUpdate', [ProductCategoryController::class, 'update'])->name('productcategory.update');
 Route::post('productcategoryDestroy', [ProductCategoryController::class, 'destroy'])->name('productcategory.destroy');
+
+// products
+
+Route::get('products', [ProductController::class, 'index'])->name('product.index');
+Route::post('products', [ProductController::class, 'store'])->name('product.store');
+Route::post('productUpdate', [ProductController::class, 'update'])->name('product.update');
+Route::post('productDestroy', [ProductController::class, 'destroy'])->name('product.destroy');
+
+
 
 
 
