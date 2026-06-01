@@ -7,6 +7,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProductCategoryController;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\SupplierController;
 
 
 
@@ -33,6 +34,13 @@ Route::get('products', [ProductController::class, 'index'])->name('product.index
 Route::post('products', [ProductController::class, 'store'])->name('product.store');
 Route::post('productUpdate', [ProductController::class, 'update'])->name('product.update');
 Route::post('productDestroy', [ProductController::class, 'destroy'])->name('product.destroy');
+
+// Suppliers 
+
+Route::get('suppliers' , [SupplierController::class, 'index'])->name('supplier.index');
+Route::post('suppliers', [SupplierController::class, 'store'])->name('supplier.store');
+Route::post('supplierUpdate', [SupplierController::class, 'update'])->name('supplier.update');
+Route::post('supplierDestroy', [SupplierController::class, 'destroy'])->name('supplier.destroy');
 
 
 

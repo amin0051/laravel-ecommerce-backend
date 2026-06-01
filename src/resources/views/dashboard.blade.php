@@ -147,6 +147,7 @@ body {
             <ul class="dropdown-menu">
               <li><a href="{{ route('productcategory.index') }}">Product Category</a></li>
                <li><a href="{{ route('product.index') }}">Product</a></li>
+               
               
               
             </ul>
@@ -167,6 +168,7 @@ body {
           Suppliers
          <ul class="dropdown-menu">
            <li>Add Suppliers</li>
+           <li><a href="{{ route('supplier.index') }}">Add Suppliers</a></li>
            <li>Suppliers List</li>
           </ul>
         </div>
