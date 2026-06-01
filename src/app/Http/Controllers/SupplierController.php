@@ -11,4 +11,8 @@ class SupplierController extends Controller
     }
 
     public function 
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> aminul
