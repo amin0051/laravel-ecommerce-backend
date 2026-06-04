@@ -3,13 +3,17 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+<<<<<<< HEAD
 use App\Models\Supplier;
 use App\Validator\SupplierValidator;
+=======
+>>>>>>> origin/main
 
 class SupplierController extends Controller
 {
     public function index(){
 
+<<<<<<< HEAD
        $results = Supplier::where('status_code', 1)->orderBy('sort_order', 'asc')->paginate(10);
         
        return view('supplier', ['results'=>$results]);
@@ -92,3 +96,9 @@ class SupplierController extends Controller
     }
 
 }
+=======
+    }
+
+    public function 
+}
+>>>>>>> origin/main

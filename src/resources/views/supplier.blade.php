@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @extends('dashboard')
 
 @section('content')
@@ -370,3 +371,6 @@ window.myErrorHandlerFields = [
 
 
 @endpush
+=======
+OK amiul
+>>>>>>> origin/main
