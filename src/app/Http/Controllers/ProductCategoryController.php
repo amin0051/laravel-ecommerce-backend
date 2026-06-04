@@ -11,11 +11,11 @@ class ProductCategoryController extends Controller
 {
 
     public function index(){
+        
         $results = ProductCategory::where('status_code', 1)->orderBy('sort_order', 'asc')->paginate(10);
         
         return view('productcategory', ['results'=>$results]);
 
-        return view('productcategory');
     }
 
     public function store(Request $request){
