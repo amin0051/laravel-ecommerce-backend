@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+>>>>>>> aminul
 @extends('dashboard')
 
 @section('content')
@@ -100,7 +104,10 @@
         <thead>
          <tr>
             <th>Supplier Name</th>
+<<<<<<< HEAD
             <th>Phone</th>
+=======
+>>>>>>> aminul
             <th>Sort order</th>
          </tr>
         </thead>
@@ -113,10 +120,15 @@
                     $html .= "<tr class='tableRow' 
                                 data-id='$value->id'
                                 data-supplier_name='$value->supplier_name'
+<<<<<<< HEAD
                                 data-phone        = '$value->phone'
                                 data-sort='$value->sort_order'>";
                     $html .= "<td>$value->supplier_name</td>";
                     $html .= "<td>$value->phone</td>";
+=======
+                                data-sort='$value->sort_order'>";
+                    $html .= "<td>$value->supplier_name</td>";
+>>>>>>> aminul
                     $html .= "<td>$value->sort_order</td>";
                     $html .= "</tr>";
                 }
@@ -374,4 +386,10 @@ window.myErrorHandlerFields = [
 
 
 @endpush
+<<<<<<< HEAD
 
+=======
+=======
+OK amiul
+>>>>>>> origin/main
+>>>>>>> aminul

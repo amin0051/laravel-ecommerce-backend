@@ -40,7 +40,10 @@ class SupplierValidator{
        
         $attributes = [
             'supplier_name' => ' Supplier Name',
+<<<<<<< HEAD
             'phone'         => ' Phone ',
+=======
+>>>>>>> aminul
             'sort_order' => 'Sort order',
         ];
 
