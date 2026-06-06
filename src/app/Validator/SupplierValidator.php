@@ -1,4 +1,5 @@
 <?php
+
 namespace App\Validator;
 
 use Illuminate\Support\Facades\Validator;
