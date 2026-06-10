@@ -9,7 +9,6 @@ function register(){
             if(res.status){
                 localStorage.setItem("clinicErpSavedSuccess", res.msg);
                 window.location.reload(); 
-                
             }else{
                 var inputError = res.err_field;
                 if(res.err_msg){
@@ -27,10 +26,3 @@ function register(){
 }
 
 
-function register(){
-    $.ajax({
-
-        url: window
-
-    });
-}

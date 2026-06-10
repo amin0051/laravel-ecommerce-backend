@@ -6,11 +6,9 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProductCategoryController;
-<<<<<<< HEAD
-=======
-use App\Http\Controllers\ProductController;
->>>>>>> origin/main
 use App\Http\Controllers\SupplierController;
+use App\Http\Controllers\ProductController;
+use App\Http\Controllers\CustomerController;
 
 
 
@@ -31,21 +29,12 @@ Route::post('productcategory', [ProductCategoryController::class, 'store'])->nam
 Route::post('productcategoryUpdate', [ProductCategoryController::class, 'update'])->name('productcategory.update');
 Route::post('productcategoryDestroy', [ProductCategoryController::class, 'destroy'])->name('productcategory.destroy');
 
-<<<<<<< HEAD
 // Supplier
 
 Route::get('suppliers' , [SupplierController::class, 'index'])->name('supplier.index');
 Route::post('suppliers' , [SupplierController::class, 'store'])->name('supplier.store');
 Route::post('supplierUpdate', [SupplierController::class, 'update'])->name('supplier.update');
 Route::post('supplierDestroy', [SupplierController::class, 'destroy'])->name('supplier.destroy');
-
-=======
-// products
-
-Route::get('products', [ProductController::class, 'index'])->name('product.index');
-Route::post('products', [ProductController::class, 'store'])->name('product.store');
-Route::post('productUpdate', [ProductController::class, 'update'])->name('product.update');
-Route::post('productDestroy', [ProductController::class, 'destroy'])->name('product.destroy');
 
 // Suppliers 
 
@@ -54,9 +43,18 @@ Route::post('suppliers', [SupplierController::class, 'store'])->name('supplier.s
 Route::post('supplierUpdate', [SupplierController::class, 'update'])->name('supplier.update');
 Route::post('supplierDestroy', [SupplierController::class, 'destroy'])->name('supplier.destroy');
 
+// products
+
+Route::get('products', [ProductController::class, 'index'])->name('product.index');
+Route::post('products', [ProductController::class, 'store'])->name('product.store');
+Route::post('productUpdate', [ProductController::class, 'update'])->name('product.update');
+Route::post('productDestroy', [ProductController::class, 'destroy'])->name('product.destroy');
+
+// cus
 
 
->>>>>>> origin/main
+
+
 
 
 
