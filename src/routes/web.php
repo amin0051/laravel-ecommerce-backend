@@ -50,7 +50,12 @@ Route::post('products', [ProductController::class, 'store'])->name('product.stor
 Route::post('productUpdate', [ProductController::class, 'update'])->name('product.update');
 Route::post('productDestroy', [ProductController::class, 'destroy'])->name('product.destroy');
 
-// cus
+// customer 
+
+Route::get('customers' , [CustomerController::class, 'index'])->name('customer.index');
+Route::post('customers' , [CustomerController::class, 'store'])->name('customer.store');
+Route::post('customerUpdate' , [CustomerController::class, 'update'])->name('customer.update');
+Route::post('customerDestroy' , [CustomerController::class, 'destroy'])->name('customer.destroy');
 
 
 
