@@ -1,7 +1,11 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 =======
 <<<<<<< HEAD
+>>>>>>> aminul
+=======
+
 >>>>>>> aminul
 @extends('dashboard')
 
@@ -387,9 +391,13 @@ window.myErrorHandlerFields = [
 
 @endpush
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 =======
 =======
 OK amiul
 >>>>>>> origin/main
+>>>>>>> aminul
+=======
+
 >>>>>>> aminul

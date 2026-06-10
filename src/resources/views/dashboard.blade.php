@@ -146,7 +146,7 @@ body {
              Medicines
             <ul class="dropdown-menu">
               <li><a href="{{ route('productcategory.index') }}">Product Category</a></li>
-               <li><a href="{{ route('product.index') }}">Product</a></li>
+              
                
               
               

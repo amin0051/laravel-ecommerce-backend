@@ -6,9 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Supplier extends Model
 {
-<<<<<<< HEAD
+
     protected $guarded = [];
-=======
-    protected $guarded =  [];
->>>>>>> origin/main
+
 }
