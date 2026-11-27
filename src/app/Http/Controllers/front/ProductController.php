@@ -13,6 +13,7 @@ class ProductController extends Controller
 {
 
     public function getProducts(Request $request) {
+        
         $products = Product::orderBy('created_at','DESC')
                     ->where('status',1);
         
@@ -22,7 +23,7 @@ class ProductController extends Controller
             $products = $products->whereIn('category_id', $catArray);
         }
 
-          // Filter Products by category
+          // Filter Products by brand
         if (!empty($request->brand)) {
             $brandArray = explode(',',$request->brand);
             $products = $products->whereIn('brand_id', $brandArray);

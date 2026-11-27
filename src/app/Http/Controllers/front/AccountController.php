@@ -66,7 +66,8 @@ class AccountController extends Controller
               'status' => 200,
               'token'  => $token,
               'id' => $user->id,
-              'name' => $user->name
+              'name' => $user->name,
+               'role' => $user->role
            ], 200);
 
         }else{

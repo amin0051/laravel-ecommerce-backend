@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 // admin routs
+use App\Http\Controllers\admin\StudentController;
 use App\Http\Controllers\admin\AuthController;
 use App\Http\Controllers\admin\CategoryController;
 use App\Http\Controllers\admin\BrandController;
@@ -12,11 +13,14 @@ use App\Http\Controllers\admin\TempImageController;
 use App\Http\Controllers\admin\ShippingController;
 use App\Http\Controllers\admin\DashboardController;
 use App\Http\Controllers\admin\OrderController as AdminOrderController;
+
 // front routes
+
 use App\Http\Controllers\front\ProductController as FrontProductController;
 use App\Http\Controllers\front\AccountController;
 use App\Http\Controllers\front\OrderController;
 use App\Http\Controllers\front\ShippingController as FrontShippingController;
+
 
 
 Route::post('/admin/login', [AuthController::class, 'authenticate']);
@@ -53,6 +57,12 @@ Route::group(['middleware' => ['auth:sanctum','checkUserRole']], function(){
 // })->middleware('auth:sanctum');
 
 Route::group(['middleware' => ['auth:sanctum','checkAdminRole']], function(){
+       
+       Route::get('students',  [StudentController::class, 'index']);
+       Route::post('studetns', [StudentController::class, 'store']);
+       Route::put('students/{id}' , [StudentController::class, 'update']);
+       Route::get('studetns/{id}' , [StudentController::class, 'show']);
+       Route::delete('students/{id}' , [StudentController::class, 'destroy']);
 
     // Route::get('categories' , [CategoryController::class, 'index']);
     // Route::get('categories/{id}', [CategoryController::class, 'show']);

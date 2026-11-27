@@ -14,7 +14,6 @@ class TempImageController extends Controller
     // Thix method wiill store the tmporeaty image
     public function store(Request $request) {
         
-       
         // Validator the request
         $validator = Validator::make($request->all(), [
             'image' => 'required|image|mimes:jpeg,png,jpg,gif'

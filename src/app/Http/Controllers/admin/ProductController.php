@@ -72,6 +72,7 @@ class ProductController extends Controller
              $productSize->save();
           }
         }
+        
        // Save the product images
 
        if(!empty($request->gallery)) {

@@ -22,8 +22,8 @@ class CategoryController extends Controller
 
     public function store(Request $request) {
            
-        $validator = Validator::make($request->all(), [
-             'name' => 'required',
+        $validator    = Validator::make($request->all(), [
+             'name'   => 'required',
              'status' => 'required'
         ]);
 
@@ -45,6 +45,7 @@ class CategoryController extends Controller
             'data'    =>  $category
         ], 200);
     }
+
 
     public function show($id) {
 
